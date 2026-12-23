@@ -1,0 +1,15 @@
+{
+  "services": {
+    "simon-says": {
+      "build": {
+        "dockerfile": "./Dockerfile",
+        "context": "."
+      },
+      "hostname": "simonsays.chrisvouga.dev",
+      "port": 80,
+      "env": {
+        "PORT": "80"
+      }
+    }
+  }
+}
