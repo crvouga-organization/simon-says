@@ -86,7 +86,7 @@ export const GameButton = ({ note }) => {
       className={clsx(
         classes.button,
         classes[NOTE_TO_POSITION[note]],
-        classes[NOTE_TO_COLOR[note]]
+        classes[NOTE_TO_COLOR[note]],
       )}
     />
   );

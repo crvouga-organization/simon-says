@@ -12,7 +12,7 @@ export const Root = () => {
         console.log("attached fast click!");
         FastClick.attach(document.body);
       },
-      false
+      false,
     );
   }, []);
 
