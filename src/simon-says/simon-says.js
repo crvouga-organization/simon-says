@@ -83,7 +83,7 @@ const reducer = createReducer(
     [actions.setStatus]: (state, action) => {
       state.status = action.payload;
     },
-  }
+  },
 );
 
 /* 
