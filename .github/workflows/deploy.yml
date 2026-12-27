@@ -77,6 +77,7 @@ jobs:
           cache-from: type=registry,ref=docker.io/${{ secrets.DOCKER_USERNAME }}/${{ github.event.repository.name }}-${{ matrix.service.name }}:buildcache
           cache-to: type=registry,ref=docker.io/${{ secrets.DOCKER_USERNAME }}/${{ github.event.repository.name }}-${{ matrix.service.name }}:buildcache,mode=max,ignore-error=true
           tags: |
+            docker.io/${{ secrets.DOCKER_USERNAME }}/simon-says:latest
             docker.io/${{ secrets.DOCKER_USERNAME }}/${{ github.event.repository.name }}-${{ matrix.service.name }}:latest
             docker.io/${{ secrets.DOCKER_USERNAME }}/${{ github.event.repository.name }}-${{ matrix.service.name }}:${{ github.sha }}
   deploy:
