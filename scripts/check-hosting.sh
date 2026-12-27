@@ -9,3 +9,11 @@ if git grep -IlEi "$pattern" -- .; then
 else
   test "$?" -eq 1
 fi
+
+# Only the short-lived repository token may publish the GitHub package.
+if git grep -IlEi 'DEPLOY_DISPATCH_TOKEN|GHCR_TOKEN|ghcr[.]io/crvouga/|permissions:[[:space:]]*write-all' -- .github; then
+  echo 'Use the repository package and its job token' >&2
+  exit 1
+else
+  test "$?" -eq 1
+fi
