@@ -10,6 +10,7 @@ access. A push to the default branch publishes the multi-platform package to
 visibility is configured independently. Verify anonymous access separately
 before using it for a public deployment.
 
-Production still uses the revision-tagged Docker Hub image built by the
-Deploy workflow. The same build publishes the existing Docker Hub latest
-tag. Neither Docker Hub path requires access to GitHub Packages.
+Production uses the [shared hosting workflow](https://github.com/crvouga-organization/personal/tree/main/packages/infra/tofu/hosting) and a revision-tagged
+image built from [hosting.json](hosting.json). [Deploy](.github/workflows/deploy.yml)
+calls it on the default branch. The separate multi-platform package is independent
+of the production release.
